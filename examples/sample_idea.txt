@@ -1,0 +1,1 @@
+AI copilot that drafts and audits SOC2 evidence for mid-market B2B SaaS companies, integrating with Notion, Google Drive, and Jira. Founders: ex-auditor + staff engineer. No revenue yet; 8 design partner LOIs.

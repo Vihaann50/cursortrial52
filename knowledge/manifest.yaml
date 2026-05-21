@@ -1,0 +1,32 @@
+# Map files to retrieval tags used by agents (config/agents.yaml).
+# Add your own excerpts from YC, a16z, podcasts, memos, etc.
+
+files:
+  yc/essentials.md:
+    - yc
+    - paul_graham
+    - startup_school
+  a16z/market_thinking.md:
+    - a16z
+    - market_sizing
+    - timing
+  vc/diligence.md:
+    - vc
+    - diligence
+    - red_flags
+  product/customer_discovery.md:
+    - product
+    - customer_discovery
+    - jobs_to_be_done
+  strategy/moats.md:
+    - strategy
+    - moats
+    - competition
+  gtm/operator_playbook.md:
+    - gtm
+    - sales
+    - unit_economics
+    - operations
+
+defaults:
+  chunk_size: 1200

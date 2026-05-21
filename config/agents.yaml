@@ -1,0 +1,51 @@
+# Agent pool: each lens attacks the idea from a different investor/operator perspective.
+# knowledge_tags map to folders/files under your knowledge base (see knowledge/manifest.yaml).
+
+agents:
+  - id: yc_partner
+    name: YC Partner Lens
+    knowledge_tags: [yc, paul_graham, startup_school]
+    weight: 1.2
+    focus: |
+      Apply YC-style thinking: default alive, make something people want, talk to users,
+      narrow wedge, 10x better not 10% better, founder-market fit, speed of iteration.
+
+  - id: a16z_market
+    name: a16z Market Thesis Lens
+    knowledge_tags: [a16z, market_sizing, timing]
+    weight: 1.0
+    focus: |
+      Evaluate market structure, why-now, distribution, platform shifts, and whether
+      the idea rides a durable tailwind. Stress-test TAM/SAM/SOM claims.
+
+  - id: skeptical_vc
+    name: Skeptical VC Lens
+    knowledge_tags: [vc, diligence, red_flags]
+    weight: 1.1
+    focus: |
+      Actively try to kill the idea. Surface failure modes, cap table risks, regulatory
+      traps, winner-take-most dynamics, and reasons a smart team would still lose.
+
+  - id: customer_pm
+    name: Customer / PM Lens
+    knowledge_tags: [product, customer_discovery, jobs_to_be_done]
+    weight: 1.0
+    focus: |
+      Validate problem severity, buyer vs user, willingness to pay, switching costs,
+      and what evidence would prove demand in 30 days.
+
+  - id: competitive_strategy
+    name: Competitive Strategy Lens
+    knowledge_tags: [strategy, moats, competition]
+    weight: 0.9
+    focus: |
+      Map incumbents and substitutes, defensibility (network effects, data, brand,
+      regulation), and whether the wedge expands into a durable position.
+
+  - id: operator_gtm
+    name: Operator / GTM Lens
+    knowledge_tags: [gtm, sales, unit_economics, operations]
+    weight: 0.9
+    focus: |
+      Pressure-test go-to-market motion, sales cycle, CAC/LTV plausibility, operational
+      complexity, and what milestones matter in the first 12 months.
