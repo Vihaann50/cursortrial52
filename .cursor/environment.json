@@ -1,0 +1,4 @@
+{
+  "name": "Startup Idea Validator",
+  "install": "if [ -f pyproject.toml ]; then python3 -m pip install --user -e \".[dev]\"; else echo 'no pyproject.toml on this revision; skipping install'; fi"
+}
